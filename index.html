@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Kevin Dave</title>
+<meta name="description" content="Kevin Dave, R&amp;B and OPM. Listen to the single Sa’yo Natagpuan.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230c0a0b'/%3E%3Ccircle cx='16' cy='16' r='10' fill='%23ff9432'/%3E%3Ccircle cx='14' cy='16.5' r='10' fill='%230c0a0b'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Michroma;src:url(fonts/michroma.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Montserrat;src:url(fonts/montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:dark;--bg:#0c0a0b;--up:#171314;--ink:#f1ecea;--soft:#b3a9a8;--line:#3a3233;--orange:#f5851f;--hot:#ff9432}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2,footer b{font-weight:750;letter-spacing:-.035em;line-height:1.02;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.8vw,52px)}h3{margin:0;font-size:20px;line-height:1.25;font-weight:650}p{margin:0;max-width:62ch}
+a{color:inherit}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+section,footer{padding:clamp(56px,8vw,112px) max(5vw,20px)}
+.in{max-width:1240px;margin:auto}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;border-radius:3px;font-weight:650;text-decoration:none;background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--hot);color:var(--bg);box-shadow:none}
+header{position:relative;height:clamp(640px,90vh,860px);overflow:hidden;background:#080607}
+header>svg{position:absolute;inset:0;width:100%;height:100%}
+header:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(#0c0a0b00,#0c0a0bd9 75%,var(--bg))}
+.pad{position:relative;z-index:1;height:100%;padding:0 max(5vw,20px)}
+header .in{height:100%;display:flex;flex-direction:column;justify-content:space-between}
+nav{display:flex;flex-wrap:wrap;gap:0 28px;padding-top:12px;font-weight:550}
+nav a{display:flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{color:var(--hot)}
+.hero{padding-bottom:36px}
+h1{font-size:min(12.6vw,176px);line-height:.9;letter-spacing:-.055em;margin-left:-.05em;white-space:nowrap}
+.sub{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;margin-top:26px}
+.sub p{font-size:clamp(20px,2vw,25px)}.row{display:flex;flex-wrap:wrap;gap:12px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,88px);align-items:center}
+.lead{margin:14px 0 6px;color:var(--soft)}
+ul{list-style:none;margin:0;padding:0}
+.songs li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding:20px 0;border-top:1px solid var(--line)}
+.songs li:last-child{border-bottom:1px solid var(--line)}
+.svc{align-items:center;margin-top:28px}.soon{display:inline-flex;align-items:center;min-height:50px;color:var(--soft)}
+.cover{display:block;width:100%;height:auto}
+.title{font-size:clamp(32px,4.4vw,60px);font-weight:700;letter-spacing:-.03em;line-height:1;margin-bottom:30px}
+.songs a{flex:1;display:flex;align-items:center;gap:0 .35em;flex-wrap:wrap;min-height:28px;font-weight:600;text-decoration:none}.songs a:after{content:"Play on Apple Music";margin-left:auto;color:var(--soft);font-weight:400;font-size:15px}.songs a:hover{color:var(--hot)}
+#about{background:var(--up)}#contact{background:var(--orange);color:var(--bg)}#contact p{font-size:18px}#contact .btn{background:var(--bg);color:var(--ink)}#contact .btn:hover{background:var(--ink);color:var(--bg)}.mail{display:table;padding:10px 0;font-size:18px;text-underline-offset:.25em}.mail:hover{text-decoration:none}.icon{width:52px;height:52px;padding:0;justify-content:center;margin-top:14px}#about .big{margin:0}
+.big{font-size:clamp(21px,2.2vw,27px);line-height:1.4;margin-top:20px}
+footer{padding-block:36px}footer .in{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;align-items:center}footer b{font-size:22px}
+@media(max-width:760px){
+ header{height:min(780px,92vh);min-height:640px}h1{white-space:normal;font-size:min(22vw,150px)}
+ #mic{transform:translate(600px,265px) scale(.82)}
+ nav{gap:0 18px;font-size:16px}
+}
+@media(max-width:620px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Schriften: Name, Logo und Überschriften in Michroma, Navigation in Montserrat Medium, Fliesstext in Montserrat Regular */
+h1,h2,.title,footer b{font-family:Michroma,Montserrat,sans-serif;font-weight:400;letter-spacing:0}
+h1{font-size:min(9.6vw,134px);line-height:1.05;letter-spacing:-.04em;margin-left:-.02em}
+h2{font-size:clamp(25px,3.3vw,40px);line-height:1.2}
+.title{font-size:clamp(25px,3.4vw,46px);line-height:1.2}
+footer b{font-size:18px}
+nav,.btn,.songs a,.mail{font-weight:500}
+body{font-size:16.5px;line-height:1.6}.big{font-size:clamp(18px,1.75vw,22px);line-height:1.6}
+@media(max-width:760px){h1{font-size:min(17vw,118px)}}
+</style></head><body>
+
+<header id="top">
+<svg viewBox="0 0 1200 760" preserveAspectRatio="xMidYMin slice" role="img" aria-label="Illustration: stage microphone in the dark, lit by orange light">
+<defs>
+<radialGradient id="haze"><stop stop-color="#f07a12"/><stop offset=".45" stop-color="#8a3c06" stop-opacity=".7"/><stop offset="1" stop-color="#1f0d02" stop-opacity="0"/></radialGradient>
+<linearGradient id="beam" x2="0" y2="1"><stop stop-color="#ff9a3c" stop-opacity=".5"/><stop offset="1" stop-color="#ff9a3c" stop-opacity="0"/></linearGradient>
+<linearGradient id="met"><stop stop-color="#fff"/><stop offset=".05" stop-color="#a49b9b"/><stop offset=".2" stop-color="#2b2526"/><stop offset=".62" stop-color="#120d0e"/><stop offset=".88" stop-color="#9a4508"/><stop offset="1" stop-color="#ffa552"/></linearGradient>
+<linearGradient id="shade" x2="0" y2="1"><stop stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".75"/></linearGradient>
+<clipPath id="cap"><rect x="-122" y="-222" width="244" height="372" rx="116"/></clipPath>
+</defs>
+<rect width="1200" height="760" fill="#080607"/>
+<ellipse cx="690" cy="300" rx="620" ry="430" fill="url(#haze)"/>
+<path d="M820-20h70L640 760H250zM1010-20h80L1010 760H640z" fill="url(#beam)"/>
+<path d="M300-20h50l190 780H330z" fill="url(#beam)" opacity=".35"/>
+<g id="mic" transform="translate(600 310) scale(1.12)">
+<path d="M-15 190h30v420h-30z" fill="url(#met)"/><path d="M-60 130h120l-22 74h-76z" fill="url(#met)"/>
+<rect x="-134" y="-234" width="268" height="396" rx="128" fill="url(#met)"/>
+<g clip-path="url(#cap)"><rect x="-122" y="-222" width="244" height="372" fill="#070405"/>
+<g fill="#3d3536"><path d="M-104-230h17v400h-17zM-72-230h17v400h-17zM-40-230h17v400h-17z"/></g><g fill="#d9d0cf"><path d="M-104-230h5v400h-5zM-72-230h4v400h-4zM-40-230h3v400h-3z"/></g>
+<g fill="#4f2404"><path d="M24-230h17v400H24zM56-230h17v400H56zM88-230h17v400H88z"/></g><g fill="#ff9838"><path d="M38-230h3v400h-3zM69-230h4v400h-4zM100-230h5v400h-5z"/></g></g>
+<rect x="-17" y="-236" width="34" height="398" rx="10" fill="#1b1516"/><path d="M-17-230h4v388h-4z" fill="#d9d0cf"/><path d="M13-230h4v388h-4z" fill="#ff9838"/>
+<rect x="-140" y="-46" width="280" height="54" rx="8" fill="url(#met)"/><path d="M-134-45H60v2h-194z" fill="#fff" opacity=".7"/>
+<rect x="-134" y="-234" width="268" height="396" rx="128" fill="url(#shade)"/>
+</g></svg>
+<div class="pad"><div class="in">
+<nav aria-label="Sections"><a href="#music">Music</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<div class="hero"><h1>Kevin Dave</h1><div class="sub"><div class="row"><a class="btn" href="#music">Listen now</a></div></div></div>
+</div></div></header>
+
+<main>
+<section id="music"><div class="in two">
+<img class="cover" src="images/sayo-natagpuan-cover.jpg" width="1200" height="1200" alt="Cover of the single Sa’yo Natagpuan by Kevin Dave: a couple in silhouette by the sea at sunset">
+<div><h2>Music</h2><p class="lead">Latest single, out 2026</p>
+<h3 class="title" lang="tl">Sa’yo Natagpuan</h3>
+<ul class="songs"><li><a href="https://music.apple.com/ch/album/sayo-natagpuan/6852512005?i=6852512011"><span lang="tl">Sa’yo Natagpuan</span></a></li><li><a href="https://music.apple.com/ch/album/sayo-natagpuan-acoustic-version/6852512005?i=6852512014"><span lang="tl">Sa’yo Natagpuan</span> (Acoustic Version)</a></li></ul>
+<div class="row svc"><a class="btn" href="https://open.spotify.com/intl-de/artist/1pcSPJLHnfmNQMSRKUOvQb">Spotify</a><a class="btn" href="https://music.apple.com/ch/artist/kevin-dave/6850826308">Apple Music</a><span class="soon">YouTube Music, coming soon</span></div></div>
+</div></section>
+
+<section id="about"><div class="in two"><h2>About Kevin Dave</h2><p class="big">Kevin Dave blends modern sounds with timeless melodies and heartfelt storytelling. Inspired by R&amp;B, Pop, OPM and nostalgic grooves, his music invites listeners to feel, dream and dance. Beyond genres, driven by creativity and a passion for music.</p></div></section>
+
+<section id="contact"><div class="in two"><h2>Contact</h2><div><p>For press and collaborations</p><a class="mail" href="mailto:kevindavemusic@proton.me">kevindavemusic@proton.me</a><a class="btn icon" href="https://www.tiktok.com/@kevindave.v" aria-label="Kevin Dave on TikTok"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></div></div></section>
+</main>
+<footer><div class="in"><b>Kevin Dave</b><a href="#top">Back to top</a></div></footer>
+</body></html>
